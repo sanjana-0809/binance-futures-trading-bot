@@ -1,0 +1,6 @@
+{"timestamp": "2026-02-19T16:37:56.941160", "level": "INFO", "message": "Sending order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}"}
+{"timestamp": "2026-02-19T16:37:57.984210", "level": "ERROR", "message": "Order failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+{"timestamp": "2026-02-19T16:39:12.546305", "level": "INFO", "message": "Sending order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}"}
+{"timestamp": "2026-02-19T16:39:13.293160", "level": "ERROR", "message": "Order failed: APIError(code=-2019): Margin is insufficient."}
+{"timestamp": "2026-02-19T16:40:29.442274", "level": "INFO", "message": "Sending order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 70000.0, 'timeInForce': 'GTC'}"}
+{"timestamp": "2026-02-19T16:40:30.203817", "level": "ERROR", "message": "Order failed: APIError(code=-2019): Margin is insufficient."}
